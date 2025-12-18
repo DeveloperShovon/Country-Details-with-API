@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Selector Card</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        /* Body Styling */
+        body {
+            background-color: #545775;
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+            margin-top: 50px;
+        }
+
+        /* Image 1: Main Card Layout */
+        .card {
+            background-color: #669bbc;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            width: 400px;
+        }
+
+        .card h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #d8f3dc;
+        }
+
+        .select-box {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #9ba0a8;
+            border-radius: 0.375rem;
+            outline: none;
+            color: #374151;
+            height: auto;
+        }
+
+        /* Image 2: Info Box Styling (Tailwind to Vanilla CSS) */
+        .info-container {
+            margin-top: 1.5rem;          /* mt-6 */
+            background-color: #f9fafb;   /* bg-gray-50 */
+            border-radius: 0.375rem;     /* rounded-md */
+            padding: 1rem;               /* p-4 */
+            border: 1px solid #e5e7eb;
+               /* border border-gray-200 */
+            /* display: none; */         /* Hidden by default as per image */
+        }
+
+        #countryName {
+            font-size: 1.25rem;          /* text-xl */
+            font-weight: 700;            /* font-bold */
+            color: #283618;              /* text-gray-800 */
+            margin-bottom: 0.75rem;      /* mb-3 */
+            margin-top: 0;
+        }
+
+        .space-y-2 > p {
+            margin-bottom: 0.5rem;       /* space-y-2 gap logic */
+            color: #432818;
+        }
+
+        .font-semibold {
+            font-weight: 600;            /* font-semibold */
+        }
+
+        /* Image 2: Flag Styling */
+        #flagImg {
+            width: 6rem;                 /* w-24 (24 * 4px = 96px) */
+            height: auto;                /* h-auto */
+            border: 1px solid #d1d5db;   /* border-gray-300 */
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Select a Country</h2>
+        <select class="select-box" id="country-List" >
+            <option  value="" disabled selected>-- Choose a country --</option>
+            
+            
+        </select>
+
+        <div id="info" class="info-container hidden">
+            <h3 id="countryName"></h3>
+            
+            <div class="space-y-2">
+                <p><span class="font-semibold">Capital:</span> <span id="capital"></span></p>
+                <p><span class="font-semibold">Region:</span> <span id="region"></span></p>
+                <p><span class="font-semibold">Population:</span> <span id="population"></span></p>
+            </div>
+
+            <img id="flagImg" src="" alt="Country Flag" />
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
